@@ -1,0 +1,42 @@
+# Build directories
+build/
+bin/
+obj/
+
+# Executable files
+qr-student-system
+*.exe
+*.out
+
+# Object files
+*.o
+*.a
+*.so
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data files (optional - comment if you want to track them)
+data/students.csv
+data/attendance.csv
+
+# Generated QR codes
+qr_codes/
+*.png
+*.jpg
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+Makefiles
+
+# Compiled Python
+__pycache__/
+*.pyc
